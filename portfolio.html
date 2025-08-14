@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio - Swasthi</title>
+  <link rel="stylesheet" href="style2.css"/>
+</head>
+<body>
+     <div class="top-banner">
+  🚀 Welcome to my Portfolio Website!
+     </div>
+	 
+	<button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+
+
+
+  <header class="intro">
+    <img src="image/image1.jpg" alt="Profile" class="profile-pic"/>
+    <h1>Hi, I'm Swasthi</h1>
+    <p>Passionate Full Stack Developer | Python & Java Enthusiast</p>
+    <a href="asset/Swasthi Bangera CV.pdf" class="btn-resume" download>📄 Download Resume</a>
+  </header>
+
+  <section class="about-me">
+    <div class="section-wrapper">
+      <h2>About Me</h2>
+      <p>
+        I'm an Information Technology [IT] student passionate about creating efficient and elegant web applications.
+		I love learning new technologies and solving real-world problems through code
+      </p>
+    </div>
+  </section>
+
+  <section class="skills">
+    <div class="section-wrapper">
+      <h2>What I Do</h2>
+      <div class="skill-boxes">
+        <div class="skill">🐍<h3>Python Developer</h3><p>12 Projects</p></div>
+        <div class="skill">☕<h3>Java Developer</h3><p>10 Projects</p></div>
+        <div class="skill">💻<h3>Frontend Developer</h3><p>15 Projects</p></div>
+        <div class="skill">🖥<h3>Backend Developer</h3><p>9 Projects</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tools">
+    <div class="section-wrapper">
+      <h2>🔧 Tools I Use</h2>
+      <div class="tool-logos">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" title="GitHub" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" title="Figma" />
+      </div>
+    </div>
+  </section>
+
+  <section class="certifications">
+    <div class="section-wrapper">
+      <h2>🏅 Certifications</h2>
+      <ul class="cert-list">
+        <li><span>📜</span> Python for Everybody – <strong>Coursera</strong></li>
+        <li><span>💻</span> Frontend Development Bootcamp – <strong>Udemy</strong></li>
+        <li><span>☕</span> Java Programming – <strong>Infosys Springboard</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="projects-section">
+    <div class="section-wrapper">
+      <h2 class="section-title">My Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Student Result Management</h3>
+          <p>Python | MySQL</p>
+        </div>
+        <div class="project-card">
+          <h3>Mini E-Commerce Website</h3>
+          <p>HTML | CSS | JavaScript</p>
+        </div>
+        <div class="project-card">
+          <h3>Java Banking System</h3>
+          <p>Java | JDBC | Oracle</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="section-wrapper">
+      <h2 class="section-title">Contact Me</h2>
+      <p>Email me at <a href="mailto:youremail@example.com">swasthibnagera5@gmail.com</a></p>
+    </div>
+  </section>
+
+  <section class="social">
+    <div class="section-wrapper">
+      <h2>Connect With Me</h2>
+      <div class="social-links">
+        <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Swasthi. All rights reserved.</p>
+  </footer>
+  
+  <script>
+  function toggleTheme() {
+    document.body.classList.toggle('light-mode');
+
+    // Change button icon
+    const btn = document.querySelector('.theme-toggle');
+    if (document.body.classList.contains('light-mode')) {
+      btn.textContent = '☀️';
+    } else {
+      btn.textContent = '🌙';
+    }
+  }
+</script>
+
+
+</body>
+</html>
